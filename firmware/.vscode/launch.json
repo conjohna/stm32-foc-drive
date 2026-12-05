@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32: debug firmware (ST-LINK)",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "deviceName": "STM32G474RET6",
+            "deviceCore": "Cortex-M4",
+            "serverInterface": "SWD",
+            "serverPort": "3333",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/firmware.elf"
+                }
+            ]
+        }
+    ]
+}

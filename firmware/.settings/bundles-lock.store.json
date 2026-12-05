@@ -210,6 +210,50 @@
       ]
     },
     {
+      "name": "st-arm-clangd",
+      "version": "23.1.0+st.3",
+      "platform": "aarch64-darwin",
+      "selected_by": [
+        {
+          "name": "st-arm-clangd",
+          "version": "23.1.0+st.3"
+        }
+      ]
+    },
+    {
+      "name": "st-arm-clangd",
+      "version": "23.1.0+st.3",
+      "platform": "x86_64-darwin",
+      "selected_by": [
+        {
+          "name": "st-arm-clangd",
+          "version": "23.1.0+st.3"
+        }
+      ]
+    },
+    {
+      "name": "st-arm-clangd",
+      "version": "23.1.0+st.3",
+      "platform": "x86_64-linux",
+      "selected_by": [
+        {
+          "name": "st-arm-clangd",
+          "version": "23.1.0+st.3"
+        }
+      ]
+    },
+    {
+      "name": "st-arm-clangd",
+      "version": "23.1.0+st.3",
+      "platform": "x86_64-windows",
+      "selected_by": [
+        {
+          "name": "st-arm-clangd",
+          "version": "23.1.0+st.3"
+        }
+      ]
+    },
+    {
       "name": "stlink-gdbserver",
       "version": "7.14.0+st.2",
       "platform": "aarch64-darwin",
